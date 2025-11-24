@@ -1,0 +1,12 @@
+[
+    {
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com",
+        "gender": "Male",
+        "phone": "1234567890",
+        "subject": "Maths",
+        "hobbies": ["Reading", "Music"],
+        "file_path": "C:\\Users\\javkumar\\PycharmProjects\\PythonProject1\\Resources\\image1.jpg"
+    }
+]
